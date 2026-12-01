@@ -5,3 +5,19 @@ updates:
     target-branch: "develop"
     schedule:
       interval: "weekly"
+  # StackRadar Clearance demo: Composer and npm updates on master, one
+  # pull request per package, a week after release.
+  - package-ecosystem: "composer"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 3
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 3

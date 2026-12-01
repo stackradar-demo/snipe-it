@@ -6,7 +6,8 @@ updates:
     schedule:
       interval: "weekly"
   # StackRadar Clearance demo: Composer and npm updates on master, one
-  # pull request per package, a week after release.
+  # pull request per package, a week after release. Clearance evaluates
+  # each one and merges those it clears once CI passes.
   - package-ecosystem: "composer"
     directory: "/"
     schedule:

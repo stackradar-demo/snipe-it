@@ -18,7 +18,7 @@
     },
     "devDependencies": {
         "all-contributors-cli": "^6.26.1",
-        "axios": "^1.11.0",
+        "axios": "^1.22.0",
         "eonasdan-bootstrap-datetimepicker": "^4.17.49",
         "jquery": "^3.7.1",
         "laravel-mix": "^6.0.49",
